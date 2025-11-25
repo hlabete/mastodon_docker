@@ -1,0 +1,24 @@
+Environnement et secrets
+.env/.env.production
+.env/*.local
+.env/*.secret
+
+# Données persistantes
+postgres/
+redis/
+system/
+
+# Assets buildés (recréés par assets:precompile)
+public/assets/
+public/packs/
+public/system/
+
+# Fichiers temporaires / IDE
+*.log
+tmp/
+log/
+node_modules/
+.bundle/
+.DS_Store
+.idea/
+.vscode/
